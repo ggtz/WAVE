@@ -35,14 +35,6 @@ pip install -r requirements.txt
 
 Our main results are based on Metaworld v1, the same version used in [Continual World](https://github.com/awarelab/continual_world)
 
-To set up the environment, follow these instructions, (make sure you are in the same conda environment):
-
-```bash
-git clone https://github.com/Farama-Foundation/Metaworld
-cd Metaworld
-git checkout 0875192
-pip install -e .
-```
 
 
 ## Quick Start
