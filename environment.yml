@@ -223,4 +223,4 @@ dependencies:
       - wandb==0.18.0
       - werkzeug==3.0.4
       - zipp==3.20.1
-prefix: /data/lijie/.conda/envs/dev_co
+
