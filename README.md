@@ -1,5 +1,9 @@
 # Adaptive Self-Weighted Neuron Modulation (WAVE)
 
+## Overview
+
+This repository contains the implementation of the paper **Weigh for Transfer: Adaptive Self-Weighted Neuron Modulation for Continual Reinforcement Learning**. WAVE is a task-description-conditioned, structure-based continual reinforcement learning framework that mitigates catastrophic forgetting and progressive capacity saturation without replaying data from previous tasks. It uses layer-wise Self-Organizing Maps to transform semantic task descriptions into sparse subnetworks, then decomposes each subnetwork into static and dynamic components. An occupancy-aware modulation mechanism adaptively regulates the influence of frozen historical parameters during inference, enabling effective knowledge reuse while preserving plasticity for new tasks. 
+
 ## Key Dependencies
 
 To create a new environemnt:
